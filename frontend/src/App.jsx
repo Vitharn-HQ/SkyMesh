@@ -4,7 +4,7 @@ import { Satellite, Radio, Globe, Activity, Zap, AlertTriangle, CheckCircle, Net
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, AreaChart, Area, ScatterChart, Scatter } from 'recharts'
 import axios from 'axios'
 
-const API_URL = 'http://localhost:8007'
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8007'
 
 function App() {
   const [satellites, setSatellites] = useState([])
